@@ -1,189 +1,101 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dentest | لتصميم المنصات التعليمية والمونتاج</title>
-  <link href="https://googleapis.com" rel="stylesheet">
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Cairo', sans-serif; }
-    body { background: #0b1120; color: #f8fafc; line-height: 1.7; }
-    header { background: linear-gradient(135deg, #0f172a, #1e293b); padding: 18px 5%; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #334155; position: sticky; top: 0; z-index: 100; }
-    .logo { font-size: 26px; font-weight: 900; color: #38bdf8; letter-spacing: 1px; }
-    .logo span { color: #f8fafc; font-size: 13px; font-weight: 600; display: block; }
-    .btn-top { background: #22c55e; color: #fff; padding: 8px 18px; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 14px; }
-    .hero { text-align: center; padding: 55px 5% 35px; background: radial-gradient(circle at top, #1e3a8a 0%, #0b1120 70%); }
-    .hero h1 { font-size: 32px; font-weight: 900; margin-bottom: 15px; color: #fff; }
-    .hero h1 span { color: #38bdf8; }
-    .hero p { max-width: 650px; margin: 0 auto 20px; color: #cbd5e1; font-size: 16px; }
-    .section { padding: 40px 5%; max-width: 1100px; margin: auto; }
-    .sec-title { text-align: center; font-size: 25px; font-weight: 900; margin-bottom: 28px; color: #38bdf8; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-    .card { background: #1e293b; border: 1px solid #334155; border-radius: 16px; padding: 24px; transition: 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
-    .card:hover { transform: translateY(-5px); border-color: #38bdf8; }
-    .card.featured { border: 2px solid #38bdf8; background: linear-gradient(180deg, #1e293b, #0f172a); }
-    .badge { background: #38bdf8; color: #0f172a; font-size: 12px; font-weight: 800; padding: 3px 10px; border-radius: 20px; width: fit-content; margin-bottom: 10px; }
-    .card h3 { font-size: 20px; margin-bottom: 8px; }
-    .price { font-size: 27px; font-weight: 900; color: #22c55e; margin-bottom: 15px; }
-    .price small { font-size: 13px; color: #94a3b8; font-weight: 400; }
-    .card ul { list-style: none; margin-bottom: 20px; }
-    .card ul li { margin-bottom: 8px; color: #cbd5e1; font-size: 14px; }
-    .card ul li::before { content: "✔ "; color: #22c55e; font-weight: bold; }
-    .select-btn { width: 100%; padding: 12px; border: none; border-radius: 10px; background: #38bdf8; color: #0f172a; font-weight: 800; font-size: 15px; cursor: pointer; }
-    .select-btn:hover { background: #0284c7; color: #fff; }
-    .order-box { background: #1e293b; border: 1px solid #38bdf8; border-radius: 18px; padding: 28px; max-width: 600px; margin: 15px auto; }
-    .form-group { margin-bottom: 15px; }
-    .form-group label { display: block; margin-bottom: 6px; font-weight: 700; font-size: 14px; color: #e2e8f0; }
-    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border-radius: 10px; border: 1px solid #475569; background: #0f172a; color: #fff; font-size: 15px; }
-    .submit-wa { width: 100%; padding: 15px; background: #22c55e; color: #fff; border: none; border-radius: 12px; font-size: 17px; font-weight: 900; cursor: pointer; margin-top: 10px; }
-    .submit-wa:hover { background: #16a34a; }
-    footer { text-align: center; padding: 22px; background: #0f172a; color: #94a3b8; font-size: 14px; border-top: 1px solid #1e293b; margin-top: 35px; }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dentest | لتصميم المنصات التعليمية والمونتاج</title>
+<link href="https://googleapis.com" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo',sans-serif;user-select:none}
+input,textarea,select{user-select:text}
+body{background:#0b1120;color:#f8fafc;line-height:1.6}
+header{background:#0f172a;padding:14px 5%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #334155;position:sticky;top:0;z-index:100;flex-wrap:wrap;gap:8px}
+.logo{font-size:25px;font-weight:900;color:#38bdf8}.logo span{color:#f8fafc;font-size:12px;display:block}
+.nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.btn-in{background:transparent;border:1.5px solid #38bdf8;color:#38bdf8;padding:6px 12px;border-radius:8px;font-weight:700;font-size:13px;cursor:pointer}
+.btn-out{background:#ef4444;border:none;color:#fff;padding:6px 12px;border-radius:8px;font-weight:700;font-size:13px;cursor:pointer}
+.btn-top{background:#22c55e;color:#fff;padding:7px 14px;border-radius:8px;text-decoration:none;font-weight:700;font-size:13px}
+.hero{text-align:center;padding:45px 5% 30px;background:radial-gradient(circle at top,#1e3a8a 0%,#0b1120 70%)}
+.hero h1{font-size:30px;font-weight:900;margin-bottom:12px}.hero h1 span{color:#38bdf8}
+.hero p{max-width:620px;margin:0 auto 18px;color:#cbd5e1;font-size:15px}
+.tag{display:inline-block;background:rgba(34,197,94,.15);border:1px solid #22c55e;color:#4ade80;padding:4px 14px;border-radius:20px;font-size:12px;font-weight:700}
+.sec{padding:35px 5%;max-width:1100px;margin:auto}
+.title{text-align:center;font-size:24px;font-weight:900;margin-bottom:24px;color:#38bdf8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:#1e293b;border:1px solid #334155;border-radius:16px;padding:22px;display:flex;flex-direction:column;justify-content:space-between}
+.card.feat{border:2px solid #38bdf8;background:linear-gradient(180deg,#1e293b,#0f172a)}
+.card.vip{border:2px solid #f59e0b;background:linear-gradient(180deg,#1e293b,#171717)}
+.badge{background:#38bdf8;color:#0f172a;font-size:11px;font-weight:800;padding:3px 10px;border-radius:20px;width:fit-content;margin-bottom:8px}
+.badge.gold{background:#f59e0b}
+.price{font-size:26px;font-weight:900;color:#22c55e;margin:8px 0 12px}.card.vip .price{color:#fbbf24}
+.price small{font-size:12px;color:#94a3b8}
+.card ul{list-style:none;margin-bottom:18px}.card ul li{margin-bottom:7px;color:#cbd5e1;font-size:13px}
+.card ul li::before{content:"✔ ";color:#22c55e;font-weight:bold}
+.btn-sel{width:100%;padding:11px;border:none;border-radius:10px;background:#38bdf8;color:#0f172a;font-weight:800;font-size:14px;cursor:pointer}
+.btn-sel.gold{background:#f59e0b}
+.box{background:#1e293b;border:1px solid #38bdf8;border-radius:16px;padding:24px;max-width:580px;margin:10px auto}
+.fg{margin-bottom:14px}.fg label{display:block;margin-bottom:5px;font-weight:700;font-size:13px;color:#e2e8f0}
+.fg input,.fg select,.fg textarea{width:100%;padding:11px;border-radius:10px;border:1px solid #475569;background:#0f172a;color:#fff;font-size:14px}
+.btn-wa{width:100%;padding:14px;background:#22c55e;color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:900;cursor:pointer;margin-top:8px}
+footer{text-align:center;padding:20px;background:#0f172a;color:#94a3b8;font-size:13px;border-top:1px solid #1e293b;margin-top:30px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.85);z-index:999;justify-content:center;align-items:center;padding:15px}
+.mbox{background:#1e293b;border:1px solid #38bdf8;border-radius:16px;padding:24px;width:100%;max-width:400px;position:relative}
+.close{position:absolute;top:10px;left:15px;background:none;border:none;color:#94a3b8;font-size:24px;cursor:pointer}
+.tabs{display:flex;gap:8px;margin-bottom:16px}
+.tab{flex:1;padding:9px;border-radius:8px;border:1px solid #475569;background:#0f172a;color:#cbd5e1;font-weight:700;cursor:pointer}
+.tab.active{background:#38bdf8;color:#0f172a;border-color:#38bdf8}
+.banner{background:#0f172a;border:1px solid #22c55e;border-radius:10px;padding:10px 14px;margin-bottom:15px;display:none;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+</style>
 </head>
-<body>
-
+<body oncontextmenu="return false;">
 <header>
   <div class="logo">Dentest <span>لتصميم المنصات التعليمية والمونتاج</span></div>
-  <a href="#order" class="btn-top">احجز باقتك الآن</a>
+  <div class="nav">
+    <button class="btn-in" id="authBtn" onclick="openModal()">تسجيل دخول 👤</button>
+    <button class="btn-out" onclick="logout()">تسجيل خروج 🚪</button>
+    <a href="#order" class="btn-top">احجز باقتك</a>
+  </div>
 </header>
-
 <section class="hero">
   <h1>انقل دروسك أونلاين باحترافية مع <span>Dentest</span></h1>
   <p>نصمم لك منصتك التعليمية الخاصة باسمك بأعلى حماية للفيديوهات، ونوفر لك تصوير الحصص بأحدث أجهزة الآيفون ومونتاج احترافي كامل.</p>
+  <div class="tag">🛡️ نظام مؤمّن بالكامل + حفظ بيانات الحساب تلقائياً</div>
 </section>
-
-<section class="section">
-  <h2 class="sec-title">اختر الباقة المناسبة لك</h2>
+<section class="sec">
+  <h2 class="title">اختر الباقة المناسبة لك</h2>
   <div class="grid">
-    <div class="card">
-      <div>
-        <span class="badge">للبداية السريعة</span>
-        <h3>المنصة الأساسية</h3>
-        <div class="price">4,000 <small>جنيه / سنوياً</small></div>
-        <ul>
-          <li>دومين واستضافة خاصة باسم المدرس</li>
-          <li>تقسيم الصفوف والدروس والامتحانات</li>
-          <li>تفعيل اشتراكات الطلاب يدوي</li>
-          <li>دعم فني وتدريب على لوحة التحكم</li>
-        </ul>
-      </div>
-      <button class="select-btn" onclick="choosePkg('المنصة الأساسية (4,000 جنيه)')">اختيار الباقة</button>
-    </div>
-
-    <div class="card featured">
-      <div>
-        <span class="badge">الأكثر طلباً ⭐</span>
-        <h3>المنصة المتكاملة</h3>
-        <div class="price">5,000 <small>جنيه / سنوياً</small></div>
-        <ul>
-          <li>كل مميزات الباقة الأساسية</li>
-          <li>ربط الدفع الفوري (فوري والمحافظ الإلكترونية)</li>
-          <li>حماية الفيديوهات ومنع التحميل والتصوير</li>
-          <li>ظهور رقم الطالب كعلامة مائية على الفيديو</li>
-        </ul>
-      </div>
-      <button class="select-btn" onclick="choosePkg('المنصة المتكاملة (5,000 جنيه)')">اختيار الباقة</button>
-    </div>
-
-    <div class="card">
-      <div>
-        <span class="badge">أقوى إمكانيات</span>
-        <h3>منصة VIP الشاملة</h3>
-        <div class="price">7,000 <small>جنيه / سنوياً</small></div>
-        <ul>
-          <li>أعلى سرعة سيرفر لتحمل آلاف الطلاب</li>
-          <li>حماية قصوى + بوابة دفع أوتوماتيك بالكامل</li>
-          <li>إدارة كاملة ورفع أول 10 حصص مجاناً</li>
-          <li>أولوية في الدعم الفني والتحديثات طوال العام</li>
-        </ul>
-      </div>
-      <button class="select-btn" onclick="choosePkg('منصة VIP الشاملة (7,000 جنيه)')">اختيار الباقة</button>
-    </div>
-
-    <div class="card">
-      <div>
-        <span class="badge">تصوير + مونتاج</span>
-        <h3>باقة التصوير والمونتاج</h3>
-        <div class="price">300 <small>جنيه / للفيديو</small></div>
-        <ul>
-          <li>تصوير الحصة بأحدث أجهزة الآيفون</li>
-          <li>مونتاج احترافي وعزل تام للضوضاء</li>
-          <li>إضافة العناوين والأسئلة على الشاشة</li>
-          <li>رفع الفيديو جاهزاً على منصتك</li>
-        </ul>
-      </div>
-      <button class="select-btn" onclick="choosePkg('تصوير ومونتاج (300 جنيه للفيديو)')">اختيار الباقة</button>
-    </div>
+    <div class="card"><div><span class="badge">للبداية السريعة</span><h3>المنصة الأساسية</h3><div class="price">4,000 <small>جنيه / سنوياً</small></div><ul><li>دومين واستضافة خاصة باسم المدرس</li><li>تقسيم الصفوف والدروس والامتحانات</li><li>تفعيل اشتراكات الطلاب يدوي</li><li>دعم فني وتدريب على لوحة التحكم</li></ul></div><button class="btn-sel" onclick="pick('المنصة الأساسية (4,000 جنيه)')">اختيار الباقة</button></div>
+    <div class="card feat"><div><span class="badge">الأكثر طلباً ⭐</span><h3>المنصة المتكاملة</h3><div class="price">5,000 <small>جنيه / سنوياً</small></div><ul><li>كل مميزات الباقة الأساسية</li><li>ربط الدفع الفوري (فوري والمحافظ)</li><li>حماية الفيديوهات ومنع التحميل</li><li>علامة مائية برقم الطالب على الفيديو</li></ul></div><button class="btn-sel" onclick="pick('المنصة المتكاملة (5,000 جنيه)')">اختيار الباقة</button></div>
+    <div class="card vip"><div><span class="badge gold">باقة VIP المؤمّنة 👑</span><h3>منصة VIP الشاملة</h3><div class="price">7,000 <small>جنيه / سنوياً</small></div><ul><li>أقوى حماية وتشفير ضد السرقة والتسريب</li><li>سيرفر فائق السرعة + دفع أوتوماتيك بالكامل</li><li>إدارة كاملة ورفع أول 10 حصص مجاناً</li><li>دعم فني VIP وتحديثات طوال العام</li></ul></div><button class="btn-sel gold" onclick="pick('منصة VIP الشاملة (7,000 جنيه)')">اختيار باقة VIP</button></div>
+    <div class="card"><div><span class="badge">تصوير + مونتاج</span><h3>باقة التصوير والمونتاج</h3><div class="price">300 <small>جنيه / للفيديو</small></div><ul><li>تصوير الحصة بأحدث أجهزة الآيفون</li><li>مونتاج احترافي وعزل تام للضوضاء</li><li>إضافة العناوين والأسئلة على الشاشة</li><li>رفع الفيديو جاهزاً على منصتك</li></ul></div><button class="btn-sel" onclick="pick('تصوير ومونتاج (300 جنيه للفيديو)')">اختيار الباقة</button></div>
   </div>
 </section>
-
-<section class="section" id="order">
-  <h2 class="sec-title">أكمل بياناتك لإرسال الطلب فوراً</h2>
-  <div class="order-box">
-    <div class="form-group">
-      <label>اسم المدرس / الأستاذة:</label>
-      <input type="text" id="teacherName" placeholder="مثال: أ/ أميرة محمود" required />
-    </div>
-    <div class="form-group">
-      <label>المادة الدراسية والمرحلة:</label>
-      <input type="text" id="subject" placeholder="مثال: لغة عربية - إعدادي وثانوي" required />
-    </div>
-    <div class="form-group">
-      <label>رقم الموبايل (واتساب):</label>
-      <input type="tel" id="phone" placeholder="010xxxxxxxx" required />
-    </div>
-    <div class="form-group">
-      <label>الباقة المختارة:</label>
-      <select id="packageSelect">
-        <option value="المنصة الأساسية (4,000 جنيه)">المنصة الأساسية (4,000 جنيه)</option>
-        <option value="المنصة المتكاملة (5,000 جنيه)" selected>المنصة المتكاملة (5,000 جنيه)</option>
-        <option value="منصة VIP الشاملة (7,000 جنيه)">منصة VIP الشاملة (7,000 جنيه)</option>
-        <option value="تصوير ومونتاج (300 جنيه للفيديو)">تصوير ومونتاج (300 جنيه للفيديو)</option>
-        <option value="باقة شهرية تصوير ومونتاج (4 فيديوهات بـ 900 جنيه)">باقة شهرية تصوير ومونتاج (4 فيديوهات بـ 900 جنيه)</option>
-      </select>
-    </div>
-    <div class="form-group">
-      <label>ملاحظات إضافية (اختياري):</label>
-      <textarea id="notes" rows="2" placeholder="اكتب أي تفاصيل أو عدد الفيديوهات المطلوبة..."></textarea>
-    </div>
-    <button class="submit-wa" onclick="sendToWhatsApp()">إرسال الطلب عبر واتساب الآن 🚀</button>
+<section class="sec" id="order">
+  <h2 class="title">أكمل بياناتك لإرسال الطلب فوراً</h2>
+  <div class="box">
+    <div class="banner" id="userBanner"><span id="welcomeTxt" style="color:#22c55e;font-weight:700"></span><button class="btn-out" onclick="logout()">تسجيل خروج</button></div>
+    <div class="fg"><label>اسم المدرس / الأستاذة:</label><input type="text" id="tName" oninput="saveDraft()" placeholder="اكتب اسم حضرتك بالكامل"></div>
+    <div class="fg"><label>المادة الدراسية والمرحلة:</label><input type="text" id="tSub" oninput="saveDraft()" placeholder="مثال: لغة عربية - إعدادي وثانوي"></div>
+    <div class="fg"><label>رقم الموبايل (واتساب):</label><input type="tel" id="tPhone" oninput="saveDraft()" placeholder="010xxxxxxxx"></div>
+    <div class="fg"><label>الباقة المختارة:</label><select id="tPkg" onchange="saveDraft()"><option value="منصة VIP الشاملة (7,000 جنيه)">منصة VIP الشاملة (7,000 جنيه) 👑</option><option value="المنصة المتكاملة (5,000 جنيه)">المنصة المتكاملة (5,000 جنيه)</option><option value="المنصة الأساسية (4,000 جنيه)">المنصة الأساسية (4,000 جنيه)</option><option value="تصوير ومونتاج (300 جنيه للفيديو)">تصوير ومونتاج (300 جنيه للفيديو)</option></select></div>
+    <div class="fg"><label>ملاحظات إضافية (اختياري):</label><textarea id="tNotes" rows="2" oninput="saveDraft()" placeholder="اكتب أي تفاصيل..."></textarea></div>
+    <button class="btn-wa" onclick="sendWA()">إرسال الطلب عبر واتساب الآن 🚀</button>
   </div>
 </section>
-
-<footer>
-  جميع الحقوق محفوظة © 2026 شركة Dentest لتصميم المنصات التعليمية والمونتاج | المنيا - العدوة
-</footer>
-
+<footer>جميع الحقوق محفوظة © 2026 شركة Dentest لتصميم المنصات التعليمية والمونتاج | المنيا - العدوة</footer>
+<div class="modal" id="authModal"><div class="mbox"><button class="close" onclick="closeModal()">×</button><div class="tabs"><button class="tab active" id="tReg" onclick="switchTab('reg')">إنشاء حساب</button><button class="tab" id="tLog" onclick="switchTab('log')">تسجيل دخول</button></div><div id="regBox"><div class="fg"><label>اسم المدرس بالكامل:</label><input type="text" id="rName" placeholder="اكتب اسم حضرتك بالكامل"></div><div class="fg"><label>المادة الدراسية:</label><input type="text" id="rSub" placeholder="مثال: لغة عربية - إعدادي وثانوي"></div><div class="fg"><label>رقم الموبايل (واتساب):</label><input type="tel" id="rPhone" placeholder="010xxxxxxxx"></div><div class="fg"><label>كلمة المرور:</label><input type="password" id="rPass" placeholder="كلمة سر سهلة"></div><button class="btn-wa" onclick="registerUser()">إنشاء الحساب وحفظ البيانات ✅</button></div><div id="logBox" style="display:none"><div class="fg"><label>رقم الموبايل المسجل:</label><input type="tel" id="lPhone" placeholder="010xxxxxxxx"></div><div class="fg"><label>كلمة المرور:</label><input type="password" id="lPass" placeholder="كلمة المرور"></div><button class="btn-wa" onclick="loginUser()">دخول لحسابي 🔓</button></div></div></div>
 <script>
-  function choosePkg(pkgName) {
-    document.getElementById('packageSelect').value = pkgName;
-    document.getElementById('order').scrollIntoView({ behavior: 'smooth' });
-  }
-
-  function sendToWhatsApp() {
-    const name = document.getElementById('teacherName').value.trim();
-    const subject = document.getElementById('subject').value.trim();
-    const phone = document.getElementById('phone').value.trim();
-    const pkg = document.getElementById('packageSelect').value;
-    const notes = document.getElementById('notes').value.trim();
-
-    if (!name || !subject || !phone) {
-      alert('من فضلك اكتب اسمك والمادة ورقم الموبايل أولاً');
-      return;
-    }
-
-    const msg = "أهلاً شركة Dentest 👋%0Aحجز طلب جديد من الموقع:%0A" +
-                "👤 الاسم: " + name + "%0A" +
-                "📚 المادة: " + subject + "%0A" +
-                "📞 الموبايل: " + phone + "%0A" +
-                "📦 الباقة المختارة: " + pkg + "%0A" +
-                (notes ? "📝 ملاحظات: " + notes : "");
-
-    const myPhone = "201096062387";
-    const waLink = "https://wa.me" + myPhone + "?text=" + msg;
-    window.open(waLink, "_blank");
-  }
+function openModal(){document.getElementById('authModal').style.display='flex';}
+  function closeModal(){document.getElementById('authModal').style.display='none';}
+function switchTab(m){document.getElementById('tReg').classList.toggle('active',m==='reg');document.getElementById('tLog').classList.toggle('active',m==='log');document.getElementById('regBox').style.display=m==='reg'?'block':'none';document.getElementById('logBox').style.display=m==='log'?'block':'none';}
+function registerUser(){var n=document.getElementById('rName').value.trim(),s=document.getElementById('rSub').value.trim(),p=document.getElementById('rPhone').value.trim(),pw=document.getElementById('rPass').value.trim();if(!n||!s||!p||!pw){alert('املأ جميع البيانات أولاً');return;}localStorage.setItem('dt_user',JSON.stringify({n:n,s:s,p:p,pw:pw}));localStorage.setItem('dt_in','1');loadUser();closeModal();alert('تم حفظ حسابك بنجاح يا '+n);}
+function loginUser(){var p=document.getElementById('lPhone').value.trim(),pw=document.getElementById('lPass').value.trim(),u=JSON.parse(localStorage.getItem('dt_user')||'null');if(u&&u.p===p&&u.pw===pw){localStorage.setItem('dt_in','1');loadUser();closeModal();}else{alert('بيانات الدخول غير صحيحة');}}
+function logout(){localStorage.removeItem('dt_in');document.getElementById('authBtn').innerText='تسجيل دخول 👤';document.getElementById('userBanner').style.display='none';document.getElementById('tName').value='';document.getElementById('tSub').value='';document.getElementById('tPhone').value='';alert('تم تسجيل الخروج بنجاح');}
+function saveDraft(){localStorage.setItem('dt_draft',JSON.stringify({n:document.getElementById('tName').value,s:document.getElementById('tSub').value,p:document.getElementById('tPhone').value,pkg:document.getElementById('tPkg').value,notes:document.getElementById('tNotes').value}));}
+function loadUser(){var isIn=localStorage.getItem('dt_in')==='1',u=JSON.parse(localStorage.getItem('dt_user')||'null'),d=JSON.parse(localStorage.getItem('dt_draft')||'null');if(isIn&&u){document.getElementById('authBtn').innerText='حسابي: '+u.n;document.getElementById('userBanner').style.display='flex';document.getElementById('welcomeTxt').innerText='أهلاً بك، '+u.n+' ('+u.s+')';document.getElementById('tName').value=u.n;document.getElementById('tSub').value=u.s;document.getElementById('tPhone').value=u.p;}else if(d){document.getElementById('tName').value=d.n||'';document.getElementById('tSub').value=d.s||'';document.getElementById('tPhone').value=d.p||'';if(d.pkg)document.getElementById('tPkg').value=d.pkg;document.getElementById('tNotes').value=d.notes||'';}}
+function pick(v){document.getElementById('tPkg').value=v;saveDraft();document.getElementById('order').scrollIntoView({behavior:'smooth'});}
+function sendWA(){var n=document.getElementById('tName').value.trim(),s=document.getElementById('tSub').value.trim(),p=document.getElementById('tPhone').value.trim(),pkg=document.getElementById('tPkg').value,nt=document.getElementById('tNotes').value.trim();if(!n||!s||!p){alert('اكتب اسمك والمادة ورقم الموبايل أولاً');return;}var text="أهلاً شركة Dentest\nطلب جديد من الموقع:\nالاسم: "+n+"\nالمادة: "+s+"\nالموبايل: "+p+"\nالباقة: "+pkg+(nt?"\nملاحظات: "+nt:"");var sl=String.fromCharCode(47);window.location.href="https:"+sl+sl+"wa.me"+sl+"201096062387?text="+encodeURIComponent(text);}
+window.onload=loadUser;
 </script>
-
 </body>
 </html>
