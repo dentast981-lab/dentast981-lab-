@@ -16,24 +16,9 @@
       --text: #f1f5f9;
       --muted: #94a3b8;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: Tahoma, Arial, sans-serif;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Tahoma, Arial, sans-serif; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--bg); color: var(--text); line-height: 1.6; }
     header {
       background: #05131c;
       border-bottom: 1px solid rgba(34, 211, 238, 0.2);
@@ -45,18 +30,8 @@
       justify-content: space-between;
       align-items: center;
     }
-
-    .brand h1 {
-      color: var(--cyan);
-      font-size: 1.6rem;
-    }
-
-    .brand span {
-      font-size: 0.8rem;
-      color: var(--muted);
-      display: block;
-    }
-
+    .brand h1 { color: var(--cyan); font-size: 1.6rem; }
+    .brand span { font-size: 0.8rem; color: var(--muted); display: block; }
     .btn-auth {
       background: transparent;
       border: 1.5px solid var(--cyan);
@@ -66,7 +41,6 @@
       font-weight: bold;
       cursor: pointer;
     }
-
     .user-badge {
       background: rgba(34, 211, 238, 0.15);
       border: 1px solid var(--cyan);
@@ -76,7 +50,6 @@
       align-items: center;
       gap: 8px;
     }
-
     .btn-logout {
       background: #ef4444;
       color: #fff;
@@ -85,35 +58,16 @@
       border-radius: 5px;
       cursor: pointer;
     }
-
-    .container {
-      max-width: 1150px;
-      margin: 0 auto;
-      padding: 35px 20px;
-    }
-
-    .title {
-      text-align: center;
-      margin-bottom: 35px;
-    }
-
-    .title h2 {
-      color: var(--cyan);
-      font-size: 1.8rem;
-      margin-bottom: 6px;
-    }
-
-    .title p {
-      color: var(--muted);
-    }
-
+    .container { max-width: 1150px; margin: 0 auto; padding: 35px 20px; }
+    .title { text-align: center; margin-bottom: 35px; }
+    .title h2 { color: var(--cyan); font-size: 1.8rem; margin-bottom: 6px; }
+    .title p { color: var(--muted); }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
       gap: 20px;
       margin-bottom: 25px;
     }
-
     .card {
       background: var(--card);
       border: 1px solid rgba(34, 211, 238, 0.25);
@@ -123,19 +77,9 @@
       flex-direction: column;
       justify-content: space-between;
     }
-
-    .card.vip {
-      border: 2px solid var(--gold);
-    }
-
-    .card.acad {
-      border: 2px solid var(--purple);
-    }
-
-    .card.store {
-      border: 2px solid var(--green);
-    }
-
+    .card.vip { border: 2px solid var(--gold); }
+    .card.acad { border: 2px solid var(--purple); }
+    .card.store { border: 2px solid var(--green); }
     .badge {
       display: inline-block;
       padding: 3px 12px;
@@ -147,50 +91,14 @@
       background: rgba(34, 211, 238, 0.15);
       color: var(--cyan);
     }
-
-    .vip .badge {
-      background: rgba(250, 204, 21, 0.2);
-      color: var(--gold);
-    }
-
-    .acad .badge {
-      background: rgba(168, 85, 247, 0.2);
-      color: #d8b4fe;
-    }
-
-    .store .badge {
-      background: rgba(16, 185, 129, 0.2);
-      color: #6ee7b7;
-    }
-
-    .price {
-      font-size: 1.8rem;
-      font-weight: bold;
-      margin: 10px 0 15px;
-    }
-
-    .price span {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: normal;
-    }
-
-    ul {
-      list-style: none;
-      margin-bottom: 20px;
-    }
-
-    li {
-      margin-bottom: 8px;
-      font-size: 0.9rem;
-      color: #e2e8f0;
-    }
-
-    li::before {
-      content: "✔ ";
-      color: var(--cyan);
-    }
-
+    .vip .badge { background: rgba(250, 204, 21, 0.2); color: var(--gold); }
+    .acad .badge { background: rgba(168, 85, 247, 0.2); color: #d8b4fe; }
+    .store .badge { background: rgba(16, 185, 129, 0.2); color: #6ee7b7; }
+    .price { font-size: 1.8rem; font-weight: bold; margin: 10px 0 15px; }
+    .price span { font-size: 0.85rem; color: var(--muted); font-weight: normal; }
+    ul { list-style: none; margin-bottom: 20px; }
+    li { margin-bottom: 8px; font-size: 0.9rem; color: #e2e8f0; }
+    li::before { content: "✔ "; color: var(--cyan); }
     .btn {
       width: 100%;
       padding: 11px;
@@ -202,20 +110,9 @@
       background: var(--cyan);
       color: #000;
     }
-
-    .vip .btn {
-      background: var(--gold);
-    }
-
-    .acad .btn {
-      background: var(--purple);
-      color: #fff;
-    }
-
-    .store .btn {
-      background: var(--green);
-    }
-
+    .vip .btn { background: var(--gold); }
+    .acad .btn { background: var(--purple); color: #fff; }
+    .store .btn { background: var(--green); }
     .media {
       background: var(--card);
       border: 1px solid rgba(34, 211, 238, 0.25);
@@ -228,7 +125,6 @@
       gap: 15px;
       margin-bottom: 45px;
     }
-
     .order-box {
       max-width: 700px;
       margin: 0 auto;
@@ -237,7 +133,6 @@
       border-radius: 18px;
       padding: 30px 25px;
     }
-
     .lock-bar {
       background: rgba(250, 204, 21, 0.15);
       border: 1px solid var(--gold);
@@ -251,7 +146,6 @@
       flex-wrap: wrap;
       gap: 10px;
     }
-
     .lock-bar button {
       background: var(--gold);
       color: #000;
@@ -261,17 +155,8 @@
       font-weight: bold;
       cursor: pointer;
     }
-
-    .group {
-      margin-bottom: 15px;
-    }
-
-    .group label {
-      display: block;
-      margin-bottom: 5px;
-      font-size: 0.9rem;
-    }
-
+    .group { margin-bottom: 15px; }
+    .group label { display: block; margin-bottom: 5px; font-size: 0.9rem; }
     .ctrl {
       width: 100%;
       padding: 11px;
@@ -281,7 +166,6 @@
       color: var(--text);
       font-size: 0.95rem;
     }
-
     .modal {
       position: fixed;
       inset: 0;
@@ -292,7 +176,6 @@
       z-index: 999;
       padding: 15px;
     }
-
     .modal-card {
       background: var(--card);
       border: 1.5px solid var(--cyan);
@@ -302,7 +185,6 @@
       padding: 25px;
       position: relative;
     }
-
     .close-x {
       position: absolute;
       top: 10px;
@@ -313,7 +195,6 @@
       font-size: 1.5rem;
       cursor: pointer;
     }
-
     .tabs {
       display: flex;
       gap: 8px;
@@ -322,7 +203,6 @@
       padding: 4px;
       border-radius: 8px;
     }
-
     .tab {
       flex: 1;
       padding: 8px;
@@ -333,12 +213,7 @@
       font-weight: bold;
       cursor: pointer;
     }
-
-    .tab.active {
-      background: var(--cyan);
-      color: #000;
-    }
-
+    .tab.active { background: var(--cyan); color: #000; }
     footer {
       text-align: center;
       padding: 20px;
@@ -571,3 +446,123 @@
 <footer>
   جميع الحقوق محفوظة © شركة Dentest | م/ يوسف (01096062387)
 </footer>
+
+<script>
+function getUser() {
+  try {
+    return JSON.parse(localStorage.getItem('dentest_u'));
+  } catch (e) {
+    return null;
+  }
+}
+
+function refreshUI() {
+  var u = getUser();
+  var btnOpen = document.getElementById('btnOpenAuth');
+  var badge = document.getElementById('userBadge');
+  var lock = document.getElementById('lockBar');
+
+  if (u) {
+    btnOpen.style.display = 'none';
+    badge.style.display = 'flex';
+    document.getElementById('userLabel').textContent = 'مرحباً، ' + u.name;
+    lock.style.display = 'none';
+    document.getElementById('cName').value = u.name;
+    document.getElementById('cPhone').value = u.phone;
+  } else {
+    btnOpen.style.display = 'inline-block';
+    badge.style.display = 'none';
+    lock.style.display = 'flex';
+  }
+}
+
+function showModal(mode) {
+  document.getElementById('authModal').style.display = 'flex';
+  var isReg = (mode === 'reg');
+  document.getElementById('tabReg').className = isReg ? 'tab active' : 'tab';
+  document.getElementById('tabLog').className = !isReg ? 'tab active' : 'tab';
+  document.getElementById('regForm').style.display = isReg ? 'block' : 'none';
+  document.getElementById('logForm').style.display = !isReg ? 'block' : 'none';
+}
+
+function hideModal() {
+  document.getElementById('authModal').style.display = 'none';
+}
+
+document.getElementById('btnOpenAuth').onclick = function() { showModal('reg'); };
+document.getElementById('btnLockOpen').onclick = function() { showModal('reg'); };
+document.getElementById('btnCloseModal').onclick = hideModal;
+document.getElementById('tabReg').onclick = function() { showModal('reg'); };
+document.getElementById('tabLog').onclick = function() { showModal('log'); };
+
+document.getElementById('btnLogout').onclick = function() {
+  localStorage.removeItem('dentest_u');
+  document.getElementById('cName').value = '';
+  document.getElementById('cPhone').value = '';
+  refreshUI();
+};
+
+var guards = document.querySelectorAll('.guard');
+for (var i = 0; i < guards.length; i++) {
+  guards[i].addEventListener('focus', function(e) {
+    if (!getUser()) { e.target.blur(); showModal('reg'); }
+  });
+  guards[i].addEventListener('click', function(e) {
+    if (!getUser()) { e.preventDefault(); showModal('reg'); }
+  });
+}
+
+document.getElementById('regForm').onsubmit = function(e) {
+  e.preventDefault();
+  var u = {
+    name: document.getElementById('rName').value.trim(),
+    phone: document.getElementById('rPhone').value.trim(),
+    pass: document.getElementById('rPass').value
+  };
+  localStorage.setItem('dentest_u', JSON.stringify(u));
+  localStorage.setItem('dentest_acc_' + u.phone, JSON.stringify(u));
+  hideModal();
+  refreshUI();
+};
+
+document.getElementById('logForm').onsubmit = function(e) {
+  e.preventDefault();
+  var p = document.getElementById('lPhone').value.trim();
+  var pw = document.getElementById('lPass').value;
+  var saved = JSON.parse(localStorage.getItem('dentest_acc_' + p));
+  if (saved && saved.pass === pw) {
+    localStorage.setItem('dentest_u', JSON.stringify(saved));
+    hideModal();
+    refreshUI();
+  } else {
+    alert('الرقم أو كلمة المرور غير صحيحة');
+  }
+};
+
+function pickPkg(pkg, type) {
+  document.getElementById('cPkg').value = pkg;
+  document.getElementById('cType').value = type;
+  if (!getUser()) { showModal('reg'); return; }
+  document.getElementById('order').scrollIntoView();
+}
+
+document.getElementById('orderForm').onsubmit = function(e) {
+  e.preventDefault();
+  if (!getUser()) { showModal('reg'); return; }
+  var msg = 'السلام عليكم م/ يوسف (شركة Dentest)%0A' +
+            'الاسم: ' + document.getElementById('cName').value + '%0A' +
+            'المشروع: ' + document.getElementById('cType').value + '%0A' +
+            'التخصص: ' + document.getElementById('cSub').value + '%0A' +
+            'الواتساب: ' + document.getElementById('cPhone').value + '%0A' +
+            'الباقة: ' + document.getElementById('cPkg').value + '%0A' +
+            'ملاحظات: ' + (document.getElementById('cNotes').value || 'لا يوجد');
+
+  var proto = 'https:' + '//';
+  var host = 'https://whatsapp.com' + '/send?phone=201096062387&text=';
+  window.open(proto + host + msg, '_blank');
+};
+
+refreshUI();
+</script>
+</body>
+</html>
