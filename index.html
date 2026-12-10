@@ -225,7 +225,6 @@
   </style>
 </head>
 <body>
-
 <header>
   <div class="brand">
     <h1>Dentest</h1>
@@ -445,9 +444,8 @@
 
 <footer>
   جميع الحقوق محفوظة © شركة Dentest | م/ يوسف (01096062387)
-</footer>
-
-<script>
+</footer>  
+  <script>
 function getUser() {
   try {
     return JSON.parse(localStorage.getItem('dentest_u'));
@@ -505,10 +503,16 @@ document.getElementById('btnLogout').onclick = function() {
 var guards = document.querySelectorAll('.guard');
 for (var i = 0; i < guards.length; i++) {
   guards[i].addEventListener('focus', function(e) {
-    if (!getUser()) { e.target.blur(); showModal('reg'); }
+    if (!getUser()) {
+      e.target.blur();
+      showModal('reg');
+    }
   });
   guards[i].addEventListener('click', function(e) {
-    if (!getUser()) { e.preventDefault(); showModal('reg'); }
+    if (!getUser()) {
+      e.preventDefault();
+      showModal('reg');
+    }
   });
 }
 
@@ -542,13 +546,19 @@ document.getElementById('logForm').onsubmit = function(e) {
 function pickPkg(pkg, type) {
   document.getElementById('cPkg').value = pkg;
   document.getElementById('cType').value = type;
-  if (!getUser()) { showModal('reg'); return; }
+  if (!getUser()) {
+    showModal('reg');
+    return;
+  }
   document.getElementById('order').scrollIntoView();
 }
 
 document.getElementById('orderForm').onsubmit = function(e) {
   e.preventDefault();
-  if (!getUser()) { showModal('reg'); return; }
+  if (!getUser()) {
+    showModal('reg');
+    return;
+  }
   var msg = 'السلام عليكم م/ يوسف (شركة Dentest)%0A' +
             'الاسم: ' + document.getElementById('cName').value + '%0A' +
             'المشروع: ' + document.getElementById('cType').value + '%0A' +
@@ -557,9 +567,7 @@ document.getElementById('orderForm').onsubmit = function(e) {
             'الباقة: ' + document.getElementById('cPkg').value + '%0A' +
             'ملاحظات: ' + (document.getElementById('cNotes').value || 'لا يوجد');
 
-  var proto = 'https:' + '//';
-  var host = 'https://whatsapp.com' + '/send?phone=201096062387&text=';
-  window.open(proto + host + msg, '_blank');
+  window.open('https://wa,me/201096062387?text=' + msg, '_blank');
 };
 
 refreshUI();
